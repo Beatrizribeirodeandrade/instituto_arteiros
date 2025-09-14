@@ -1,0 +1,80 @@
+public/
+  oficina-teatro.jpg
+  cinearteiros.jpg
+  declame.jpg
+  evento-comunidade.jpg
+  ricardo.jpg
+  felha.jpg
+src/
+  main.jsx
+  Site.jsx
+  index.css
+index.html
+package.json
+vite.config.js
+postcss.config.js
+tailwind.config.js
+.vercel.json
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instituto Arteiros</title>
+  </head>
+  <body class="antialiased bg-gray-50">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import InstitutoArteirosSite from './Site'
+import './index.css'
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <InstitutoArteirosSite />
+  </React.StrictMode>,
+)
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+{
+  "name": "instituto-arteiros-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "framer-motion": "^10.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^5.0.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0"
+  }
+}
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  build: {
+    outDir: 'dist'
+  }
+})
+{
+  "build": {
+    "env": {
+      "NODE_VERSION": "18"
+    }
+  }
+}
